@@ -166,17 +166,17 @@ Type | string | Book attribute to search for the query (resume, name or author)
 ### Call answer
 
 Call answer example: 
-{
-    "_message": "Here is your search results",
-    "data": [
-        {
-            "id": "5VmAi3oBvBCORirf5slt",
-            "name": "Elastic search pour les nuls",
-            "author": "Patrick Tacos",
-            "resume": "Michelle Rodriguez a abandonné son livre"
-        }
-    ]
-}
+`{`
+    `"_message": "Here is your search results",`
+    `"data": [`
+        `{`
+            `"id": "5VmAi3oBvBCORirf5slt",`
+            `"name": "Elastic search pour les nuls",`
+            `"author": "Patrick Tacos",`
+            `"resume": "Michelle Rodriguez a abandonné son livre"`
+        `}`
+    `]`
+`}`
 
 Call answer elements:
 
