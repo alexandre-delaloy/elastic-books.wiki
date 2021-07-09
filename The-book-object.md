@@ -11,7 +11,7 @@ The book object has the following properties:
 	`Author: string "author"`
 	`Resume: string "resume"`
 
-The Api has a make command to load its database with mockup books. It is also possible to create, update or delete them manually.
+The Api has a make command to load its database with mockup books. It is also possible to create, update or delete them manually. A search functionnality is available, powered by elastic search.
 
 ## Create call
 
