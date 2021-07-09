@@ -1,3 +1,3 @@
-* [Home](https://github.com/Tichyus/projet_wiki/wiki)
-* [Books](https://github.com/Tichyus/projet_wiki/wiki/articles)
-    * [The `Book` object](https://github.com/Tichyus/projet_wiki/wiki/articles#the-article-object)
+* [Home](https://github.com/blyndusk/elastic-books/wiki)
+* [The `Book` object](https://github.com/blyndusk/elastic-books/wiki/The-book-object#introduction)
+    * [Create call](https://github.com/blyndusk/elastic-books/wiki/The-book-object#create-call)
