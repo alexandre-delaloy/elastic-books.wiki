@@ -2,6 +2,6 @@
 * [The `Book` object](https://github.com/blyndusk/elastic-books/wiki/The-book-object#introduction)
     * [Create call](https://github.com/blyndusk/elastic-books/wiki/The-book-object#create-call)
     * [Read call](https://github.com/blyndusk/elastic-books/wiki/The-book-object#read-call)
-    * [Delete call]https://github.com/blyndusk/elastic-books/wiki/The-book-object#delete-call)
+    * [Delete call](https://github.com/blyndusk/elastic-books/wiki/The-book-object#delete-call)
     * [update call](https://github.com/blyndusk/elastic-books/wiki/The-book-object#update-call)
     * [search call](https://github.com/blyndusk/elastic-books/wiki/The-book-object#search-call)
