@@ -6,7 +6,7 @@ This Api is made to search "book" objects. It is also possible to create, update
 
 The book object has the following properties: 
 
-        `Id:     string "id"`
+`Id:     string "id"`
 	`Name:   string "name"`
 	`Author: string "author"`
 	`Resume: string "resume"`
